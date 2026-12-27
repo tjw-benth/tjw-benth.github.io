@@ -4285,6 +4285,13 @@ bsky-embed {
 	overflow-wrap: break-word;
 }
 
+/* the template gives every button a tall outlined box, which stretched the CV pop-up's close cross */
+#cv-modal-close {
+	box-shadow: none;
+	height: 1.6em;
+	width: 1.6em;
+}
+
 /* Impact numbers strip */
 .numbers-strip {
 	display: flex;
