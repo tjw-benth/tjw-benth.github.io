@@ -4420,3 +4420,271 @@ bsky-embed {
 #field-map a.leaflet-popup-close-button {
 	color: #aaa;
 }
+
+/* =============================================================================
+   Site layout, December 2026. Overrides the template rules above, so keep it last.
+   ============================================================================= */
+
+:root {
+	--base: #2e3141;
+	--panel: #353849;
+	--rule: rgba(255, 255, 255, 0.125);
+	--page: 1100px;
+	--gutter: 2rem;
+	--side: 280px;
+	--gap: 3.5rem;
+}
+
+html { scroll-padding-top: 4rem; }
+body { padding-top: 3.5rem; }
+
+/* Top bar */
+#header {
+	background: var(--panel);
+	border-bottom: 1px solid var(--rule);
+	height: 3.5rem;
+	line-height: 3.5rem;
+	padding: 0;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+}
+#header .bar {
+	max-width: var(--page);
+	margin: 0 auto;
+	padding: 0 var(--gutter);
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+#header h1 { margin: 0; }
+#header nav {
+	position: static;
+	height: auto;
+	line-height: 3.5rem;
+	display: flex;
+}
+#header nav a { padding: 0 0 0 2rem; text-decoration: none; }
+#header nav a[aria-current="page"] { color: #fff; }
+#header nav a[href="#menu"] { display: none; }
+
+/* Sections: straight edges, two shades */
+#wrapper { background: var(--base); }
+.wrapper:before, .wrapper:after { display: none; }
+.wrapper,
+.wrapper.style2 { padding: 3.5rem 0; margin: 0; }
+.wrapper .inner,
+#footer .inner {
+	width: auto;
+	max-width: var(--page);
+	margin: 0 auto;
+	padding: 0 var(--gutter);
+}
+.wrapper p { max-width: 34em; text-align: left; }
+.wrapper h2.major { font-size: 1em; margin-bottom: 1.5rem; padding-bottom: 0.75rem; }
+a.special:not(.button) { margin: 1rem 0 0; }
+
+/* Fixed left column lines up photo, headings and text down the whole page */
+.row-split {
+	display: grid;
+	grid-template-columns: var(--side) minmax(0, 1fr);
+	gap: var(--gap);
+	align-items: start;
+}
+.row-split img.side { width: 100%; height: auto; display: block; border-radius: 6px; object-fit: cover; }
+.row-split h2 { font-size: 1em; margin: 0; }
+
+/* Intro */
+#intro { padding-top: 3.5rem; }
+#intro img.side { aspect-ratio: 4 / 5; object-position: 50% 20%; }
+#intro h2 { font-size: 1.9em; line-height: 1.3; margin-bottom: 0.25rem; }
+#intro h2 span { display: inline-block; font-size: 0.5em; margin-left: 0.75rem; }
+#intro .role { max-width: none; color: #fff; margin-bottom: 1.25rem; }
+#intro .degrees { list-style: none; padding: 0; margin: 1.25rem 0 1.5rem; font-size: 0.9em; }
+#intro .degrees li { padding: 0; }
+.link-row { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.75rem 1.75rem; align-items: center; }
+.link-row li { padding: 0; }
+.link-row .button.small { padding: 0 1.75em; }
+.contact-icons { gap: 0.75rem 1rem; }
+.contact-icons a.icon { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--rule); border-radius: 6px; }
+.contact-icons a.icon:before { font-size: 1.25rem; }
+.contact-icons a.icon:hover { background: rgba(255, 255, 255, 0.075); }
+
+#research { padding-top: 0; }
+#research img.side { aspect-ratio: 4 / 3; object-position: 50% 28%; }
+
+/* Publications */
+.pub-list { list-style: none; padding: 0; margin: 0; }
+.pub-list li { padding: 0 0 1.25rem; margin-bottom: 1.25rem; border-bottom: 1px solid var(--rule); }
+.pub-list p { margin: 0; max-width: 44em; overflow-wrap: anywhere; }
+.pub-list strong { font-weight: 700; }
+
+/* Project cards */
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+.card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; border-radius: 6px; margin-bottom: 1rem; }
+.card img.logo { object-fit: contain; background: #fff; padding: 0.5rem; }
+.card h3 { text-transform: none; letter-spacing: 0.02em; font-size: 1em; margin-bottom: 0.25rem; }
+.card .when { font-size: 0.8em; font-style: italic; margin-bottom: 0.75rem; }
+.card p { font-size: 0.9em; }
+
+/* Map */
+#field-map { height: 440px; border-radius: 6px; overflow: hidden; margin: 1.5rem 0 0.5rem; }
+
+/* Photos */
+.photo-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; margin-bottom: 1.5rem; }
+.photo-grid figure { margin: 0; }
+.photo-grid img { width: 100%; height: auto; aspect-ratio: 4 / 3;object-fit: cover; display: block; border-radius: 6px; }
+.photo-grid figcaption { font-size: 0.75em; line-height: 1.5; margin-top: 0.5rem; }
+
+/* Contact */
+#footer { background: var(--panel); padding: 3.5rem 0 2rem; }
+#footer h2.major { font-size: 1em; }
+#footer .link-row { margin-bottom: 1.25rem; }
+#footer .inner > * { width: auto; margin-left: 0; margin-right: 0; flex: none; }
+#footer .inner { display: block; }
+#footer address { font-style: normal; font-size: 0.85em; margin-bottom: 1.5rem; }
+#footer .copyright { margin: 0; }
+
+@media screen and (max-width: 980px) {
+	:root { --side: 220px; --gap: 2rem; }
+	.cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media screen and (max-width: 736px) {
+	:root { --gutter: 1.25rem; }
+	#header { position: fixed; }
+	#header nav a { display: none; }
+	#header nav a[href="#menu"] { display: inline-block; padding: 0 0.9rem; line-height: 2.4rem; margin: 0.55rem 0; }
+	#header nav a[href="#menu"]:before { float: right; margin-left: 0.6rem; }
+	#header .bar { padding-right: 0.75rem; }
+	.wrapper,
+	.wrapper.style2,
+	#footer { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+	#intro { padding-top: 1.75rem; }
+	#research { padding-top: 0; }
+	.row-split { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+	#intro img.side { width: 150px; }
+	#intro h2 { font-size: 1.5em; margin-bottom: 0.5rem; }
+	#intro h2 span { display: block; margin: 0; }
+	.cards { grid-template-columns: minmax(0, 1fr); }
+	.photo-grid { gap: 0.75rem; }
+}
+
+@media screen and (max-width: 480px) {
+	#header nav a[href="#menu"] { text-indent: 0; width: auto; overflow: visible; }
+	#header nav a[href="#menu"]:before { position: static; text-indent: 0; width: auto; }
+}
+
+/* ---------- Other pages ---------- */
+
+.page-head .page-title { font-size: 1.9em; margin-bottom: 0.75rem; }
+.page-head p { max-width: 44em; }
+
+.pubs .row-split + .row-split { margin-top: 3rem; }
+.pubs .pub-list li:last-child { margin-bottom: 1.25rem; }
+.packages .row-split + .row-split,
+.reading .row-split + .row-split { margin-top: 3rem; }
+
+/* Projects: one card style, detail folded away */
+.project { padding: 2.5rem 0; border-bottom: 1px solid var(--rule); }
+.project:first-child { padding-top: 0; }
+.project:last-child { border-bottom: 0; padding-bottom: 0; }
+.project img.side { aspect-ratio: 4 / 3; }
+.project img.logo { object-fit: contain; background: #fff; padding: 0.5rem; }
+.project h3 { text-transform: none; letter-spacing: 0.02em; font-size: 1.1em; margin-bottom: 0.25rem; max-width: 36em; }
+.when { font-size: 0.8em; font-style: italic; }
+details { margin-bottom: 0.75rem; }
+summary { cursor: pointer; font-size: 0.9em; text-decoration: underline; text-underline-offset: 0.25em; margin-bottom: 0.75rem; }
+.project .link-row { font-size: 0.9em; margin-top: 0.75rem; }
+
+/* Data Science */
+.two-up { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 3rem; align-items: start; }
+.two-up h3 { font-size: 0.9em; }
+#tidytuesday-highlights { margin-top: 1.5rem; }
+#tidytuesday-highlights .tidytuesday-project { margin: 0; background: none; border: 0; padding: 0; box-shadow: none; transform: none; }
+#tidytuesday-highlights h3 { text-transform: none; letter-spacing: 0.02em; }
+#tidytuesday-highlights img { margin: 0; box-shadow: none; border-radius: 6px; }
+.pkg-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; }
+.packages h3 { text-transform: none; letter-spacing: 0.02em; font-size: 0.95em; margin-bottom: 0.5rem; }
+.packages ul { font-size: 0.9em; }
+.sheet h3 { text-transform: none; letter-spacing: 0.02em; font-size: 0.95em; min-height: 3em; margin-bottom: 0.5rem; }
+.sheet .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem; }
+.sheet .pair a { border: 0; }
+.sheet img { width: 100%; height: auto; display: block; border-radius: 4px; aspect-ratio: auto; margin: 0; }
+.sheet > a { font-size: 0.85em; }
+.card.sheet img, .sheet .pair img { object-fit: contain; }
+
+@media screen and (max-width: 736px) {
+	.two-up, .pkg-grid { grid-template-columns: minmax(0, 1fr); }
+	.project img.side { width: 100%; }
+}
+
+/* TidyTuesday dashboards are very tall; show each whole inside an equal box */
+#tidytuesday-highlights img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; }
+
+/* Year blocks are already separated by the list rules; package groups need air under the intro */
+.years .row-split + .row-split { margin-top: 0; }
+.packages .inner + .row-split { margin-top: 2rem; }
+
+/* Labels that are sub-headings, the closing line under the photos, and long-form text */
+.row-split > h3 { font-size: 1em; margin: 0; }
+.wrapper p.follow { max-width: none; }
+.prose p, .prose li { max-width: 44em; }
+.prose h3.major { margin-top: 2em; }
+.prose h3.major:first-child { margin-top: 0; }
+.project > a { display: block; border: 0; }
+
+/* Sea ice behind the top of each page and the footer. The picture is a separate fixed layer, so it
+   stays still while the page scrolls over it; clip-path shows it only inside its own section.
+   (background-attachment: fixed would do nothing on iPhones.) Same flat tint as the template used. */
+#intro,
+.wrapper.page-head,
+#footer {
+	position: relative;
+	background: transparent;
+	clip-path: inset(0);
+}
+
+#intro::before,
+.wrapper.page-head::before,
+#footer::before {
+	content: '';
+	display: block;
+	position: fixed;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	width: auto;
+	height: auto;
+	box-shadow: none;
+	z-index: -1;
+	background: linear-gradient(rgba(46, 49, 65, 0.8), rgba(46, 49, 65, 0.8)), url("../../images/photo-11.jpg") center bottom / cover no-repeat;
+}
+
+/* wide screens: the top sections only cover the upper part of the screen, so raise the picture to keep
+   the floes in view (they are 52% of the picture's width down from its top edge) */
+@media screen and (min-width: 981px) {
+	#intro::before {
+		background-position: center, center calc(430px - 52vw);
+		background-size: auto, 100vw auto;
+	}
+
+	.wrapper.page-head::before {
+		background-position: center, center calc(260px - 52vw);
+		background-size: auto, 100vw auto;
+	}
+}
+
+/* same for the page headers on upright phones and tablets (floes are 69% of the way down the picture) */
+@media screen and (max-width: 980px) and (orientation: portrait) {
+	.wrapper.page-head::before {
+		background-position: center, center calc(300px - 0.69 * max(100vh, 900px));
+		background-size: auto, auto max(100vh, 900px);
+	}
+}
+
+/* a blur on the wrapper would un-fix the layers and make the picture jump as the phone menu opens */
+body.is-menu-visible #page-wrapper { filter: none; }

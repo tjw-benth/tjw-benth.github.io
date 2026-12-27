@@ -8,7 +8,7 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="Tom Williams — quantitative marine ecologist and research fellow at Åbo Akademi University, specialising in benthic ecology, trait-based analysis, and reproducible data science.">
+	<meta name="description" content="Tom Williams — quantitative marine ecologist and postdoctoral researcher at Åbo Akademi University, specialising in benthic ecology, trait-based analysis, and reproducible data science.">
 	<meta name="keywords" content="marine ecology, quantitative ecology, data science, biodiversity, Åbo Akademi, benthic ecology, trait-based analysis, ecosystem function">
 	<meta name="author" content="Tom Williams">
 	<title>Tom Williams - Quantitative Marine Ecologist</title>
@@ -16,27 +16,34 @@
 	<!-- Open Graph / Social sharing -->
 	<meta property="og:type" content="website">
 	<meta property="og:title" content="Tom Williams — Quantitative Marine Ecologist">
-	<meta property="og:description" content="Tom Williams — quantitative marine ecologist and research fellow at Åbo Akademi University, specialising in benthic ecology, trait-based analysis, and reproducible data science.">
+	<meta property="og:description" content="Tom Williams — quantitative marine ecologist and postdoctoral researcher at Åbo Akademi University, specialising in benthic ecology, trait-based analysis, and reproducible data science.">
 	<meta property="og:url" content="https://tjw-benth.github.io/">
 	<meta property="og:image" content="https://tjw-benth.github.io/images/photo-01.jpg">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:site" content="@tjw_97">
 	<!-- bump ?v= whenever main.css changes: Pages caches for 10 min, and a browser holding the old stylesheet renders the new HTML unstyled -->
-	<link rel="stylesheet" href="assets/css/main.css?v=20261227">
+	<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
 	<noscript><link rel="stylesheet" href="assets/css/noscript.css"></noscript>
 	<!-- Leaflet.js (field sites map — self-hosted) -->
 	<link rel="stylesheet" href="assets/css/leaflet.css">
 </head>
-<body class="is-preload">
+<body>
 	<!-- Page Wrapper -->
 	<div id="page-wrapper">
+
 		<!-- Header -->
-		<header id="header" class="alt">
-			<h1><a href="index.html">TJW</a></h1>
-			<nav>
-				<a href="#menu" aria-label="Open navigation menu">Menu</a>
-				<button id="audience-toggle" aria-label="Toggle audience mode">Switch to: General</button>
-			</nav>
+		<header id="header">
+			<div class="bar">
+				<h1><a href="index.html">TJW</a></h1>
+				<nav aria-label="Main">
+					<a href="index.html" aria-current="page">Home</a>
+					<a href="publications.html">Publications</a>
+					<a href="projects.html">Projects</a>
+					<a href="datascience.html">Data Science</a>
+					<a href="#" aria-label="Download CV">CV</a>
+					<a href="#menu" aria-label="Open navigation menu">Menu</a>
+				</nav>
+			</div>
 		</header>
 
 		<!-- Navigation Menu -->
@@ -55,162 +62,127 @@
 			</div>
 		</nav>
 
-		<!-- Hero Banner -->
-		<section id="banner">
-			<div class="inner">
-				<div class="logo" aria-hidden="true">
-					<span class="fas fa-dragon" style="font-size:24px;"></span>
-				</div>
-				<h2>
-					Tom Williams
-					<span class="smaller-text">PhD, MSci</span>
-				</h2>
-				<p>Quantitative Marine Ecologist · Reproducible Data Science · Biodiversity &amp; Ecosystem Function</p>
-				<p style="font-size:0.75em;color:rgba(255,255,255,0.6);margin-top:0.4em;font-style:italic;">Understanding how ecosystems respond to change — through experiments, traits, and data.</p>
-			</div>
-		</section>
-
 		<!-- Main Content -->
 		<main id="wrapper">
-			<!-- Biography + Education Section -->
-			<section id="one" class="wrapper spotlight style2">
-				<div class="inner">
-					<div class="image">
-						<img loading="lazy" src="images/photo-01.jpg" alt="Tom Williams profile photo">
-					</div>
-					<div class="content">
-						<h2 class="major">Biography</h2>
-						<p>
-							I'm a postdoctoral researcher at Åbo Akademi University. My work asks what happens to ecosystems — particularly seafloor communities — when environmental conditions shift. The ecology and the quantitative methods carry equal weight; the experiments generate the questions the statistics have to answer.
-						</p>
-						<ul class="icons" style="margin-top: 1em;">
-							<li><i class="fas fa-graduation-cap" aria-hidden="true"></i> &nbsp;<strong>PhD</strong> Marine Ecology — University of Southampton (2023)</li>
-							<li><i class="fas fa-graduation-cap" aria-hidden="true"></i> &nbsp;<strong>MSci</strong> Marine Biology — University of Southampton (2019)</li>
+			<section id="intro" class="wrapper">
+				<div class="inner row-split">
+					<img class="side" src="images/photo-01.jpg" alt="Tom Williams profile photo">
+					<div>
+						<h2>Tom Williams <span>PhD, MSci</span></h2>
+						<p class="role">Quantitative Marine Ecologist · Reproducible Data Science · Biodiversity &amp; Ecosystem Function</p>
+						<p>I'm a postdoctoral researcher at Åbo Akademi University. My work asks what happens to ecosystems — particularly seafloor communities — when environmental conditions shift. The ecology and the quantitative methods carry equal weight; the experiments generate the questions the statistics have to answer.</p>
+						<ul class="degrees">
+							<li><strong>PhD</strong> Marine Ecology — University of Southampton (2023)</li>
+							<li><strong>MSci</strong> Marine Biology — University of Southampton (2019)</li>
+						</ul>
+						<ul class="link-row contact-icons">
+							<li><a href="#" aria-label="Download CV" class="button primary small">Download CV</a></li>
+							<li><a href="mailto:thomas.williams@abo.fi" class="icon solid fa-envelope" aria-label="thomas.williams@abo.fi" title="thomas.williams@abo.fi"></a></li>
+							<li><a href="https://orcid.org/0000-0002-6616-955X" target="_blank" rel="noopener noreferrer" class="icon brands fa-orcid" aria-label="ORCID" title="ORCID"></a></li>
+							<li><a href="https://scholar.google.com/citations?user=3uMUK9wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="icon brands fa-google-scholar" aria-label="Google Scholar" title="Google Scholar"></a></li>
 						</ul>
 					</div>
 				</div>
 			</section>
 
-			<!-- Research Interests Section -->
-			<section id="two" class="wrapper alt spotlight style3">
-				<div class="inner">
-					<div class="image">
-						<img loading="lazy" src="images/photo-02.jpg" alt="Tom Williams in Arctic research clothing">
-					</div>
-					<div class="content">
+			<section id="research" class="wrapper">
+				<div class="inner row-split">
+					<img class="side" src="images/photo-02.jpg" alt="Tom Williams in Arctic research clothing" loading="lazy">
+					<div>
 						<h2 class="major">Research Interests</h2>
-						<div class="academic-only">
-							<p>Benthic ecology, functional traits, Arctic and temperate systems, and how biodiversity loss translates into shifts in ecosystem function. I work across scales: individual organism behaviour in controlled experiments, community-level multivariate analysis, and broader questions about what trait variation predicts under environmental change.</p>
-						</div>
-						<div class="general-only">
-							<p>I study the animals and communities living on and in the seafloor, and how they respond when their environment changes — warming, acidification, physical disturbance. The goal is to understand what those responses mean for the broader health of the ocean: what gets cycled, what gets stored, what gets lost.</p>
-						</div>
+						<p>Benthic ecology, functional traits, Arctic and temperate systems, and how biodiversity loss translates into shifts in ecosystem function. I work across scales: individual organism behaviour in controlled experiments, community-level multivariate analysis, and broader questions about what trait variation predicts under environmental change.</p>
 						<a href="projects.html" class="special">Learn more</a>
 					</div>
 				</div>
 			</section>
 
-			<!-- By the Numbers Strip -->
-			<section id="numbers" class="wrapper style4">
-				<div class="inner">
-					<h2 class="major">By the Numbers</h2>
-					<div class="numbers-strip">
-						<div>
-							<span class="stat-value">7</span>
-							<span class="stat-label">peer-reviewed publications</span>
-						</div>
-						<div>
-							<span class="stat-value">3</span>
-							<span class="stat-label">NERC/EU-funded projects</span>
-						</div>
-						<div>
-							<span class="stat-value">5</span>
-							<span class="stat-label">research expeditions</span>
-						</div>
-						<div>
-							<span class="stat-value">2</span>
-							<span class="stat-label">active international projects</span>
-						</div>
-						<div>
-							<span class="stat-value">7+</span>
-							<span class="stat-label">years research experience</span>
-						</div>
+			<section id="featured-pub" class="wrapper style2 pubs">
+				<div class="inner row-split">
+					<h2>Latest Work</h2>
+					<div>
+						<p><strong>Niedzwiedz et al. (2026).</strong> Environmental gradients shape littoral communities and macroalgal performance in a High Arctic fjord (Woodfjorden, Svalbard). <em>Ecology and Evolution</em>, 16(12), e74878. <a href="https://doi.org/10.1002/ece3.74878" target="_blank" rel="noopener noreferrer" style="margin-left:0.4em;">doi:10.1002/ece3.74878</a></p>
+						<p>Along the run-off gradient in Woodfjorden (Svalbard), benthic eDNA communities mainly tracked longitude and temperature, while for pelagic ones only salinity was statistically clear. I built the benthic/pelagic trait classification behind that split and helped draft the methods, interpretation and discussion.</p>
+					</div>
+				</div>
+				<div class="inner row-split">
+					<h2>Selected Publications</h2>
+					<div>
+						<ul class="pub-list">
+							<li>
+								<p><strong>Williams, T.J.</strong>, Garcia, C.R., Godbold, J.A., Archambault, P., Solan, M. (2025). Co-extinctions and co-compensatory species responses to climate change moderate ecosystem futures. <em>Global Change Biology</em>, 31(10), e70539. <a href="https://doi.org/10.1111/gcb.70539" target="_blank" rel="noopener noreferrer">https://doi.org/10.1111/gcb.70539</a></p>
+							</li>
+							<li>
+								<p>Putuhena, H., <strong>Williams, T.J.</strong>, Sturt, F., White, D., Solan, M., Godbold, J.A., Gourvenec, S. (2025). Integrated geospatial datasets to inform marine spatial planning and impact assessment in waters surrounding the United Kingdom. <em>Scientific Data</em>, 12, 1845. <a href="https://doi.org/10.1038/s41597-025-05950-5" target="_blank" rel="noopener noreferrer">https://doi.org/10.1038/s41597-025-05950-5</a></p>
+							</li>
+							<li>
+								<p><strong>Williams, T.J.</strong>, Basford, P., Katsamenis, O., Solan, M., Foster, G.L., Standish, C.D., Godbold, J.A., Archambault, P. (2024). Three-dimensional reconstruction of high latitude bamboo coral via X-ray microfocus Computed Tomography. <em>Scientific Data</em>, 11, 602. <a href="https://doi.org/10.1038/s41597-024-03396-9" target="_blank" rel="noopener noreferrer">https://doi.org/10.1038/s41597-024-03396-9</a></p>
+							</li>
+						</ul>
+						<a href="publications.html" class="special">All publications</a>
 					</div>
 				</div>
 			</section>
 
-			<!-- Field Sites Map -->
-			<section id="fieldmap" class="wrapper alt style5">
+			<section id="projects" class="wrapper">
+				<div class="inner">
+					<h2 class="major">Previous and Current Projects</h2>
+					<div class="cards">
+						<article class="card">
+							<img src="images/project-01.jpg" alt="SEA-Quester logo" class="logo" loading="lazy">
+							<h3>SEA-Quester</h3>
+							<p class="when">Current (2025–present) · EU Grant #101136480</p>
+							<p><strong>SEA-Quester</strong> investigates marine carbon cycling in novel ecosystems in the polar seas that are emerging due to climate change.</p>
+							<a href="projects.html" class="special">Learn more</a>
+						</article>
+						<article class="card">
+							<img src="images/photo-15.jpg" alt="Villum Research Station, NE Greenland" loading="lazy">
+							<h3>Station Nord 2026 Expedition</h3>
+							<p class="when">August 2026 · SEA-Quester · EU Grant #101136480</p>
+							<p>Led soft-sediment benthic sampling at Prinsesse Ingeborg Halvø, NE Greenland (~81.6°N), including Van Veen grab sampling, sediment processing and water column profiling.</p>
+							<a href="projects.html" class="special">Learn more</a>
+						</article>
+						<article class="card">
+							<img src="images/project-02.jpg" alt="Offshore wind and benthic interactions" loading="lazy">
+							<h3>Benthic-Offshore Wind Interactions Evaluation (BOWIE)</h3>
+							<p class="when">Ongoing · PDRA 2024–2025 · NERC Grant #NE/X008991/1</p>
+							<p>The <strong>ECOWind</strong> BOWIE project addresses the impact of offshore wind expansion on marine ecosystems and biodiversity, aiming to support sustainable decision-making.</p>
+							<a href="projects.html" class="special">Learn more</a>
+						</article>
+					</div>
+					<a href="projects.html" class="button small">Browse All</a>
+				</div>
+			</section>
+
+			<section id="fieldmap" class="wrapper style2">
 				<div class="inner">
 					<h2 class="major">Scientific Footprint</h2>
 					<p>Research positions, expeditions, field sites, and collaborations across the Arctic, sub-Arctic, North Atlantic, and beyond. Click a marker for details.</p>
-					<div id="field-map" style="height: 420px; border-radius: 6px; overflow: hidden;"></div>
+					<div id="field-map"></div>
 				</div>
 			</section>
 
-
-			<!-- Latest News / Bluesky Feed -->
-			<section id="news" class="wrapper style6">
+			<section id="talks" class="wrapper">
 				<div class="inner">
-					<h2 class="major">Latest News</h2>
-					<p>Follow along on <a href="https://bsky.app/profile/tjw97.bsky.social" target="_blank" rel="noopener noreferrer">@tjw97.bsky.social</a> for updates on research, fieldwork, and data science.</p>
-					<bsky-embed
-						username="tjw97.bsky.social"
-						limit="1"
-						load-more="false">
-					</bsky-embed>
-					<h3 style="margin-top:2em;margin-bottom:0.75em;font-size:0.9em;letter-spacing:0.1em;text-transform:uppercase;opacity:0.7;">Conferences &amp; Presentations</h3>
-					<div class="photo-carousel" role="region" aria-roledescription="carousel" aria-label="Conference and presentation photos">
-						<div class="photo-carousel-track">
-							<figure>
-								<img loading="lazy" src="images/photo-14.jpg" alt="Tom Williams on stage presenting on intraspecific trait variation at Nordic Oikos–GfÖ 2026" width="1600" height="1200">
-								<figcaption>Nordic Oikos–GfÖ 2026 · Odense, Denmark</figcaption>
-							</figure>
-							<figure>
-								<img loading="lazy" src="images/photo-13.jpg" alt="Tom Williams presenting Kongsfjorden benthic community results to a seminar audience" width="1600" height="1200">
-								<figcaption>SEA-Quester General Assembly 2026 · Husö, Åland Islands</figcaption>
-							</figure>
-							<figure>
-								<img loading="lazy" src="images/photo-04.jpg" alt="Tom Williams presenting at the ECOWind Annual Impact Meeting 2024" width="2048" height="1536">
-								<figcaption>ECOWind Annual Impact Meeting 2024 · Southampton, UK</figcaption>
-							</figure>
-							<figure>
-								<img loading="lazy" src="images/photo-03.jpg" alt="Tom Williams presenting at the Aura Conference 2024" width="2048" height="1536">
-								<figcaption>Aura Conference 2024 · Hull, UK</figcaption>
-							</figure>
-						</div>
-						<button type="button" class="photo-carousel-btn prev" aria-label="Previous photos">&#8249;</button>
-						<button type="button" class="photo-carousel-btn next" aria-label="Next photos">&#8250;</button>
+					<h2 class="major">Conferences &amp; Presentations</h2>
+					<div class="photo-grid">
+						<figure>
+							<img loading="lazy" src="images/photo-14.jpg" alt="Tom Williams on stage presenting on intraspecific trait variation at Nordic Oikos–GfÖ 2026" width="1600" height="1200">
+							<figcaption>Nordic Oikos–GfÖ 2026 · Odense, Denmark</figcaption>
+						</figure>
+						<figure>
+							<img loading="lazy" src="images/photo-13.jpg" alt="Tom Williams presenting Kongsfjorden benthic community results to a seminar audience" width="1600" height="1200">
+							<figcaption>SEA-Quester General Assembly 2026 · Husö, Åland Islands</figcaption>
+						</figure>
+						<figure>
+							<img loading="lazy" src="images/photo-04.jpg" alt="Tom Williams presenting at the ECOWind Annual Impact Meeting 2024" width="2048" height="1536">
+							<figcaption>ECOWind Annual Impact Meeting 2024 · Southampton, UK</figcaption>
+						</figure>
+						<figure>
+							<img loading="lazy" src="images/photo-03.jpg" alt="Tom Williams presenting at the Aura Conference 2024" width="2048" height="1536">
+							<figcaption>Aura Conference 2024 · Hull, UK</figcaption>
+						</figure>
 					</div>
-				</div>
-			</section>
-
-			<!-- Featured Publication -->
-			<section id="featured-pub" class="wrapper alt style2">
-				<div class="inner">
-					<h2 class="major">Latest Work</h2>
-					<p>
-						<strong>Niedzwiedz et al. (2026).</strong> Environmental gradients shape littoral communities and macroalgal performance in a High Arctic fjord (Woodfjorden, Svalbard). <em>Ecology and Evolution</em>, 16(12), e74878.
-						<a href="https://doi.org/10.1002/ece3.74878" target="_blank" rel="noopener noreferrer" style="margin-left:0.4em;">doi:10.1002/ece3.74878</a>
-					</p>
-					<div class="academic-only">
-						<p>Along the run-off gradient in Woodfjorden (Svalbard), benthic eDNA communities mainly tracked longitude and temperature, while for pelagic ones only salinity was statistically clear. I built the benthic/pelagic trait classification behind that split and helped draft the methods, interpretation and discussion.</p>
-					</div>
-					<div class="general-only">
-						<p>Run-off from land makes the inner part of Woodfjorden, Svalbard, darker and fresher. Niedzwiedz et al. (2026) read the community from DNA in the water: seabed species mainly followed location in the fjord and temperature, while for open-water species only salinity showed a clear link. I sorted the species into those two groups and helped write up the methods and discussion.</p>
-					</div>
-					<a href="publications.html" class="special">All publications</a>
-				</div>
-			</section>
-
-			<!-- Projects Section -->
-			<section id="four" class="wrapper style3">
-				<div class="inner">
-					<h2 class="major">Previous and Current Projects</h2>
-					<div id="featured-projects"></div>
-					<ul class="actions">
-						<li><a href="projects.html" class="button">Browse All</a></li>
-					</ul>
+					<p class="follow">Follow along on <a href="https://bsky.app/profile/tjw97.bsky.social" target="_blank" rel="noopener noreferrer">@tjw97.bsky.social</a> for updates on research, fieldwork, and data science.</p>
 				</div>
 			</section>
 		</main>
@@ -219,46 +191,18 @@
 		<footer id="footer">
 			<div class="inner">
 				<h2 class="major">Contact Details and Socials</h2>
-				<ul class="contact">
-					<li class="icon solid fa-envelope">
-						<a href="mailto:thomas.williams@abo.fi" target="_blank" rel="noopener noreferrer">thomas.williams@abo.fi</a>
-					</li>
-					<li class="icon solid fa-graduation-cap">
-						<a href="https://scholar.google.com/citations?user=3uMUK9wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-					</li>
-					<li class="icon brands fa-orcid">
-						<a href="https://orcid.org/0000-0002-6616-955X" target="_blank" rel="noopener noreferrer">Thomas Williams</a>
-					</li>
-					<li class="icon brands fa-researchgate">
-						<a href="https://www.researchgate.net/profile/Thomas-Williams-3" target="_blank" rel="noopener noreferrer">Thomas Williams</a>
-					</li>
-					<li class="icon brands fa-bluesky">
-						<a href="https://bsky.app/profile/tjw97.bsky.social" target="_blank" rel="noopener noreferrer">@tjw97.bsky.social</a>
-					</li>
-					<li class="icon brands fa-linkedin">
-						<a href="https://www.linkedin.com/in/tjwinspire/" target="_blank" rel="noopener noreferrer">tjw-inspire</a>
-					</li>
-					<li class="icon brands fa-github">
-						<a href="https://github.com/tjw-benth" target="_blank" rel="noopener noreferrer">tjw-benth</a>
-					</li>
-					<li class="icon brands fa-x-twitter">
-						<a href="https://twitter.com/tjw_97" target="_blank" rel="noopener noreferrer">@tjw_97</a>
-					</li>
-					<li class="icon solid fa-id-card">
-						<a href="https://sciprofiles.com/profile/tjw-benth" target="_blank" rel="noopener noreferrer">SciProfiles</a>
-					</li>
-					<li class="icon solid fa-home">
-						<address>
-							<a href="https://www.abo.fi/en/faculty-of-science-and-engineering/" target="_blank" rel="noopener noreferrer">
-								Aurum / Faculty of Science and Engineering<br />
-								Åbo Akademi University<br />
-								Henrikinkatu 2<br />
-								20500 Turku<br />
-								Finland
-							</a>
-						</address>
-					</li>
+				<ul class="link-row contact-icons">
+					<li><a href="mailto:thomas.williams@abo.fi" class="icon solid fa-envelope" aria-label="thomas.williams@abo.fi" title="thomas.williams@abo.fi"></a></li>
+					<li><a href="https://scholar.google.com/citations?user=3uMUK9wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="icon brands fa-google-scholar" aria-label="Google Scholar" title="Google Scholar"></a></li>
+					<li><a href="https://orcid.org/0000-0002-6616-955X" target="_blank" rel="noopener noreferrer" class="icon brands fa-orcid" aria-label="ORCID" title="ORCID"></a></li>
+					<li><a href="https://www.researchgate.net/profile/Thomas-Williams-3" target="_blank" rel="noopener noreferrer" class="icon brands fa-researchgate" aria-label="ResearchGate" title="ResearchGate"></a></li>
+					<li><a href="https://bsky.app/profile/tjw97.bsky.social" target="_blank" rel="noopener noreferrer" class="icon brands fa-bluesky" aria-label="Bluesky" title="Bluesky"></a></li>
+					<li><a href="https://www.linkedin.com/in/tjwinspire/" target="_blank" rel="noopener noreferrer" class="icon brands fa-linkedin" aria-label="LinkedIn" title="LinkedIn"></a></li>
+					<li><a href="https://github.com/tjw-benth" target="_blank" rel="noopener noreferrer" class="icon brands fa-github" aria-label="GitHub" title="GitHub"></a></li>
+					<li><a href="https://twitter.com/tjw_97" target="_blank" rel="noopener noreferrer" class="icon brands fa-x-twitter" aria-label="X" title="X"></a></li>
+					<li><a href="https://sciprofiles.com/profile/tjw-benth" target="_blank" rel="noopener noreferrer" class="icon solid fa-id-card" aria-label="SciProfiles" title="SciProfiles"></a></li>
 				</ul>
+				<address><a href="https://www.abo.fi/en/faculty-of-science-and-engineering/" target="_blank" rel="noopener noreferrer">Aurum / Faculty of Science and Engineering, Åbo Akademi University, Henrikinkatu 2, 20500 Turku, Finland</a></address>
 				<ul class="copyright">
 					<li>&copy; TJW 2026. All rights reserved.</li>
 					<li>Design: <a href="https://html5up.net" target="_blank" rel="noopener noreferrer">HTML5 UP</a></li>
@@ -274,8 +218,6 @@
 	<script src="assets/js/breakpoints.min.js"></script>
 	<script src="assets/js/util.js"></script>
 	<script src="assets/js/main.js"></script>
-	<script src="assets/js/toggle.js"></script>
-	<script src="assets/js/fetchprojects.js"></script>
 	<!-- Leaflet.js field sites map (self-hosted) -->
 	<script src="assets/js/leaflet.min.js"></script>
 	<script>
@@ -294,7 +236,7 @@
 			// colour key: blue = positions/institutions, orange = sea expeditions, purple = research training, green = workshops/collaborations
 			var sites = [
 				// Positions & institutions
-				{ lat: 60.45,  lng: 22.27,  color: '#4fc3f7', name: 'Åbo Akademi University, Turku, Finland',               note: 'Research Fellow — SEA-Quester (EU 101136480), 2025–present' },
+				{ lat: 60.45,  lng: 22.27,  color: '#4fc3f7', name: 'Åbo Akademi University, Turku, Finland',               note: 'Postdoctoral researcher — SEA-Quester (EU 101136480), 2025–present' },
 				{ lat: 50.93,  lng: -1.40,  color: '#4fc3f7', name: 'University of Southampton, UK',                         note: 'PhD Marine Ecology (2019–2023) · PDRA: BOWIE — geospatial analysis &amp; experiments on offshore wind impacts on UK benthos (NE/X008991/1, 2024–2025) · ITV traits project (NE/T001577/1, 2024)' },
 
 				// Sea expeditions
@@ -336,23 +278,6 @@
 			map.fitBounds(sites.map(function(s) { return [s.lat, s.lng]; }), { padding: [20, 20] });
 		})();
 	</script>
-	<script>
-		// Conference photo carousel: the buttons page through the scroll-snap track (swiping works natively), wrapping at either end
-		document.querySelectorAll('.photo-carousel').forEach(function (carousel) {
-			var track = carousel.querySelector('.photo-carousel-track');
-			function page(dir) {
-				var max = track.scrollWidth - track.clientWidth;
-				var target = track.scrollLeft + dir * track.clientWidth;
-				if (dir > 0 && track.scrollLeft >= max - 1) { target = 0; }
-				if (dir < 0 && track.scrollLeft <= 1) { target = max; }
-				track.scrollTo({ left: target });
-			}
-			carousel.querySelector('.prev').addEventListener('click', function () { page(-1); });
-			carousel.querySelector('.next').addEventListener('click', function () { page(1); });
-		});
-	</script>
-	<!-- Bluesky embed feed -->
-	<script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed@0.3.0/dist/bsky-embed.es.js"></script>
 	<!-- Analytics: GoatCounter (privacy-friendly, no cookies) -->
 	<script data-goatcounter="https://tjw-benth.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <!-- CV Download Modal -->

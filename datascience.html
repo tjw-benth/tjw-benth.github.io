@@ -20,376 +20,294 @@
 		<meta property="og:image" content="https://tjw-benth.github.io/images/photo-01.jpg">
 		<meta name="twitter:card" content="summary_large_image">
 		<meta name="twitter:site" content="@tjw_97">
-		<link rel="stylesheet" href="assets/css/main.css?v=20261227" />
+		<link rel="stylesheet" href="assets/css/main.css?v=20261227g" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
-	<body class="is-preload">
+<body>
+	<!-- Page Wrapper -->
+	<div id="page-wrapper">
 
-		<!-- Page Wrapper -->
-		<div id="page-wrapper">
-
-			<!-- Header -->
-			<header id="header" class="alt">
+		<!-- Header -->
+		<header id="header">
+			<div class="bar">
 				<h1><a href="index.html">TJW</a></h1>
-				<nav>
+				<nav aria-label="Main">
+					<a href="index.html">Home</a>
+					<a href="publications.html">Publications</a>
+					<a href="projects.html">Projects</a>
+					<a href="datascience.html" aria-current="page">Data Science</a>
+					<a href="#" aria-label="Download CV">CV</a>
 					<a href="#menu" aria-label="Open navigation menu">Menu</a>
-					<button id="audience-toggle" aria-label="Toggle audience mode">Switch to: General</button>
 				</nav>
-			</header>
+			</div>
+		</header>
 
-			<!-- Navigation Menu -->
-			<nav id="menu" role="navigation" aria-label="Main navigation">
+		<!-- Navigation Menu -->
+		<nav id="menu" role="navigation" aria-label="Main navigation">
+			<div class="inner">
+				<h2>Menu</h2>
+				<ul class="links">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="publications.html">Publications</a></li>
+					<li><a href="projects.html">Projects</a></li>
+					<li><a href="datascience.html">Data Science</a></li>
+					<li><a href="#footer">Contact</a></li>
+					<li><a href="#" aria-label="Download CV">CV</a></li>
+				</ul>
+				<button type="button" class="close" aria-label="Close menu">Close</button>
+			</div>
+		</nav>
+
+		<!-- Main Content -->
+		<main id="wrapper">
+			<section class="wrapper page-head">
 				<div class="inner">
-					<h2>Menu</h2>
-					<ul class="links">
-						<li><a href="index.html">Home</a></li>
-						<li><a href="publications.html">Publications</a></li>
-						<li><a href="projects.html">Projects</a></li>
-						<li><a href="datascience.html">Data Science</a></li>
-						<li><a href="#footer">Contact</a></li>
-						<li><a href="#" aria-label="Download CV">CV</a></li>
-					</ul>
-					<button type="button" class="close" aria-label="Close menu">Close</button>
+					<h2 class="page-title">Data Science</h2>
+					<p>My statistical toolkit has been built project by project. Below are the packages I actually use, in contexts where defaults break: mixed models with complex variance structures, multivariate abundance data, functional diversity indices, Bayesian hierarchical models. The resources section is kept for students and ECRs who find it useful.</p>
 				</div>
-			</nav>
+			</section>
 
-			<!-- Wrapper -->
-			<section id="wrapper">
-				<header>
-					<div class="inner">
-						<span class="fas fa-dragon" style="font-size:24px;"></span>
-						<h2>Data Science</h2>
-						<div class="academic-only">
-						<p>My statistical toolkit has been built project by project. Below are the packages I actually use, in contexts where defaults break: mixed models with complex variance structures, multivariate abundance data, functional diversity indices, Bayesian hierarchical models. The resources section is kept for students and ECRs who find it useful.</p>
-					</div>
-					<div class="general-only">
-						<p>Ecological data is messy: different species sampled at different rates, environments that vary in ways that matter statistically, thousands of observations that need to be compared across different conditions. Below are the tools I use to deal with that honestly. The resources section has guides and references for anyone getting started with R.</p>
-					</div>
-					</div>
-				</header>
-
-				<!-- Content -->
-				<div class="wrapper">
-					<div class="inner">
-						<div class="content">
-							<!-- My Work Section -->
-							<h2 class="major">My Work</h2>
-
+			<section class="wrapper style2">
+				<div class="inner">
+					<h2 class="major">My Work</h2>
+					<div class="two-up">
+						<div>
 							<h3>Analytical toolkit</h3>
 							<p>My quantitative work spans community ecology (PERMANOVA, constrained and unconstrained ordination via vegan), mixed-effects and GLS models for heteroscedastic biological data (nlme, following Zuur protocols), generalised linear latent variable models for multivariate abundance data (gllvm), functional trait analysis including community-weighted means and trait-based dissimilarity (FD, betapart), and Bayesian modelling (brms). Analyses are organised into reproducible pipelines using targets.</p>
-
+						</div>
+						<div>
 							<h3>Open work</h3>
 							<p>I maintain an open archive of TidyTuesday data visualisation projects — weekly practice in exploratory analysis, ggplot2, and communicating data clearly. All code is public: <a href="https://github.com/tjw-benth/TidyTuesday" target="_blank" rel="noopener noreferrer">github.com/tjw-benth/TidyTuesday</a>.</p>
-
-							<hr>
-
-							<!-- TidyTuesday Section -->
-							<h2 class="major">TidyTuesday Projects</h2>
-							<p>
-								A showcase of my data analysis and visualization projects from 
-								<a href="https://github.com/rfordatascience/tidytuesday?tab=readme-ov-file" target="_blank" rel="noopener noreferrer">TidyTuesday</a>, 
-								a community data science initiative. You can explore all of my projects in 
-								<a href="https://github.com/tjw-benth/TidyTuesday" target="_blank" rel="noopener noreferrer">my GitHub repository</a>.
-							</p>
-
-							<div class="refresh-note">
-								<strong>Featured Highlights:</strong> Two random projects are showcased below. Refresh the page to see different projects!
-							</div>
-
-							<div id="tidytuesday-highlights">
-								<!-- Dynamic content will be inserted here -->
-							</div>
-
-							<!-- Resources: academic audience -->
-							<div class="academic-only">
-							<!-- R packages Section -->
-							<section>
-								<h2 class="major"><i class="fab fa-r-project" aria-hidden="true"></i> R packages</h2>
-								<p>A small sample of ones I use regularly.</p>
-								<br>
-								<h3 class="major"><i class="fas fa-database" aria-hidden="true"></i> Data wrangling</h3>
-								<ul>
-									<li><i class="fas fa-terminal" aria-hidden="true"></i> <a href="https://cli.r-lib.org/reference/index.html" target="_blank" rel="noopener noreferrer">cli</a> - Command line interface tools</li>
-									<li><i class="fas fa-layer-group" aria-hidden="true"></i> <a href="https://www.tidyverse.org/index.html" target="_blank" rel="noopener noreferrer">tidyverse</a> - Collection of data science packages</li>
-									<li><i class="fas fa-fish" aria-hidden="true"></i> <a href="https://docs.ropensci.org/worrms/" target="_blank" rel="noopener noreferrer">worrms</a> - World Register of Marine Species client</li>
-								</ul>
-								<br>
-								<h3 class="major"><i class="fas fa-calculator" aria-hidden="true"></i> Data analysis</h3>
-
-								<h3>Mixed models &amp; GLS</h3>
-								<ul>
-									<li><i class="fas fa-sitemap" aria-hidden="true"></i> <a href="https://cran.r-project.org/web/packages/nlme/index.html" target="_blank" rel="noopener noreferrer">nlme</a> — GLS and linear mixed models; heteroscedastic variance structures</li>
-									<li><i class="fas fa-project-diagram" aria-hidden="true"></i> <a href="https://glmmtmb.github.io/glmmTMB/" target="_blank" rel="noopener noreferrer">glmmTMB</a> — generalised mixed models with flexible variance and zero-inflation</li>
-									<li><i class="fas fa-code-branch" aria-hidden="true"></i> <a href="https://cran.r-project.org/web/packages/lme4/index.html" target="_blank" rel="noopener noreferrer">lme4</a> — standard mixed-effects models</li>
-								</ul>
-
-								<h3>Multivariate ecology</h3>
-								<ul>
-									<li><i class="fas fa-seedling" aria-hidden="true"></i> <a href="https://github.com/vegandevs/vegan" target="_blank" rel="noopener noreferrer">vegan</a> — community ecology; PERMANOVA, ordination, diversity indices</li>
-									<li><i class="fas fa-th" aria-hidden="true"></i> <a href="https://jenniniku.github.io/gllvm/" target="_blank" rel="noopener noreferrer">gllvm</a> — generalised linear latent variable models for multivariate abundance data</li>
-									<li><i class="fas fa-object-group" aria-hidden="true"></i> <a href="https://cran.r-project.org/web/packages/betapart/index.html" target="_blank" rel="noopener noreferrer">betapart</a> — beta diversity partitioning</li>
-								</ul>
-
-								<h3>Functional diversity</h3>
-								<ul>
-									<li><i class="fas fa-shapes" aria-hidden="true"></i> <a href="https://cran.r-project.org/web/packages/FD/index.html" target="_blank" rel="noopener noreferrer">FD</a> — functional diversity indices and community-weighted means</li>
-								</ul>
-
-								<h3>Post-hoc inference &amp; model selection</h3>
-								<ul>
-									<li><i class="fas fa-calculator" aria-hidden="true"></i> <a href="https://cran.r-project.org/web/packages/emmeans/index.html" target="_blank" rel="noopener noreferrer">emmeans</a> — estimated marginal means and contrasts</li>
-									<li><i class="fas fa-filter" aria-hidden="true"></i> <a href="https://cran.r-project.org/web/packages/MuMIn/index.html" target="_blank" rel="noopener noreferrer">MuMIn</a> — multi-model inference and AICc selection</li>
-								</ul>
-
-								<h3>Model validation</h3>
-								<ul>
-									<li><i class="fas fa-heartbeat" aria-hidden="true"></i> <a href="https://cran.r-project.org/web/packages/DHARMa/index.html" target="_blank" rel="noopener noreferrer">DHARMa</a> — residual diagnostics for hierarchical models using simulation</li>
-								</ul>
-
-								<h3>Bayesian</h3>
-								<ul>
-									<li><i class="fas fa-dice" aria-hidden="true"></i> <a href="https://paul-buerkner.github.io/brms/" target="_blank" rel="noopener noreferrer">brms</a> — Bayesian mixed models via Stan</li>
-								</ul>
-
-								<h3>Reproducible pipelines</h3>
-								<ul>
-									<li><i class="fas fa-bullseye" aria-hidden="true"></i> <a href="https://docs.ropensci.org/targets/" target="_blank" rel="noopener noreferrer">targets</a> — pipeline toolkit for reproducible R workflows</li>
-								</ul>
-								<br>
-								<h3 class="major"><i class="fas fa-chart-line" aria-hidden="true"></i> Plotting</h3>
-								<ul>
-									<li><i class="fas fa-play" aria-hidden="true"></i> <a href="https://gganimate.com/articles/gganimate.html" target="_blank" rel="noopener noreferrer">gganimate</a> - Animated ggplot2 graphics</li>
-									<li><i class="fas fa-square" aria-hidden="true"></i> <a href="https://davidhodge931.github.io/ggblanket/index.html" target="_blank" rel="noopener noreferrer">ggblanket</a> - Simplified ggplot2 wrapper</li>
-									<li><i class="fas fa-water" aria-hidden="true"></i> <a href="https://mikkovihtakari.github.io/ggOceanMaps/" target="_blank" rel="noopener noreferrer">ggOceanMaps</a> - Ocean and land maps</li>
-									<li><i class="fas fa-stream" aria-hidden="true"></i> <a href="https://github.com/davidsjoberg/ggstream" target="_blank" rel="noopener noreferrer">ggstream</a> - Stream plots in ggplot2</li>
-									<li><i class="fas fa-font" aria-hidden="true"></i> <a href="https://wilkelab.org/ggtext/" target="_blank" rel="noopener noreferrer">ggtext</a> - Rich text rendering for ggplot2</li>
-									<li><i class="fas fa-palette" aria-hidden="true"></i> <a href="https://github.com/BlakeRMills/MetBrewer" target="_blank" rel="noopener noreferrer">MetBrewer</a> - Color palettes from the Met Museum</li>
-									<li><i class="fas fa-th-large" aria-hidden="true"></i> <a href="https://patchwork.data-imaginist.com/" target="_blank" rel="noopener noreferrer">patchwork</a> - Compose ggplot2 plots</li>
-									<li><i class="fas fa-map" aria-hidden="true"></i> <a href="https://r-spatial.github.io/sf/" target="_blank" rel="noopener noreferrer">sf</a> - Simple features for spatial data</li>
-									<li><i class="fas fa-globe" aria-hidden="true"></i> <a href="https://edzer.github.io/sp/" target="_blank" rel="noopener noreferrer">sp</a> - Spatial data classes and methods</li>
-									<li><i class="fas fa-chart-area" aria-hidden="true"></i> <a href="https://plotly.com/r/violin/" target="_blank" rel="noopener noreferrer">plotly</a> - Interactive web graphics</li>
-								</ul>
-							</section>
-							<br>
-							<section>
-								<h2 class="major"><i class="fas fa-book" aria-hidden="true"></i> Books and Literature</h2>
-								<p>A selection that I always seem to refer back to.</p>
-								<br>
-								<article>
-									<h3 class="major">
-										<i class="fab fa-python" aria-hidden="true"></i> 
-										<a href="https://www.google.com/search?q=Data%20Structures%20%26%20Algorithms%20With%20Python%20-%20Kent%20D.%20Lee%2C%20Steve%20Hubbard" target="_blank" rel="noopener noreferrer">
-											Data Structures & Algorithms With Python
-										</a>
-									</h3>
-									<p><i class="fas fa-user" aria-hidden="true"></i> <em>Kent D. Lee & Steve Hubbard</em></p>
-								</article>
-								<br>
-								<article>
-									<h3 class="major">
-										<i class="fab fa-r-project" aria-hidden="true"></i> 
-										<a href="https://www.google.com/search?q=Data%20Visualization%20with%20R%20-%20Rob%20Kabacoff" target="_blank" rel="noopener noreferrer">
-											Data Visualization with R
-										</a>
-									</h3>
-									<p><i class="fas fa-user" aria-hidden="true"></i> <em>Rob Kabacoff</em></p>
-								</article>
-								<br>
-								<article>
-									<h3 class="major">
-										<i class="fas fa-chart-bar" aria-hidden="true"></i> 
-										<a href="https://www.google.com/search?q=Practical%20Statistics%20for%20Data%20Scientists" target="_blank" rel="noopener noreferrer">
-											Practical Statistics for Data Scientists, 2nd edition
-										</a>
-									</h3>
-									<p><i class="fas fa-users" aria-hidden="true"></i> <em>Peter Bruce, Andrew Bruce & Peter Gedeck</em></p>
-								</article>
-								<br>
-								<article>
-									<h3 class="major">
-										<i class="fas fa-cogs" aria-hidden="true"></i>
-										<a href="https://raps-with-r.dev/" target="_blank" rel="noopener noreferrer">
-											Building reproducible analytical pipelines with R
-										</a>
-									</h3>
-									<p><i class="fas fa-user" aria-hidden="true"></i> <em>Bruno Rodrigues</em></p>
-								</article>
-								<br>
-								<article>
-									<h3 class="major">
-										<i class="fab fa-r-project" aria-hidden="true"></i>
-										<a href="https://www.springer.com/gp/book/9780387874579" target="_blank" rel="noopener noreferrer">
-											Mixed Effects Models and Extensions in Ecology with R
-										</a>
-									</h3>
-									<p><i class="fas fa-users" aria-hidden="true"></i> <em>Alain Zuur, Elena Ieno, Neil Walker, Anatoly Saveliev &amp; Graham Smith</em></p>
-								</article>
-							</section>
-							<br>
-							<section>
-								<h2 class="major"><i class="fas fa-link" aria-hidden="true"></i> Other Resources</h2>
-								<p>A selection of resources that I have found useful.</p>
-								<br>
-								<article>
-									<h3 class="major">
-										<i class="fab fa-github" aria-hidden="true"></i> 
-										<a href="https://github.com/Chandra0505/Data-Science-Resources" target="_blank" rel="noopener noreferrer">
-											Data Science Resources (Github)
-										</a>
-									</h3>
-								</article>
-								<br>
-								<article>
-									<h3 class="major">
-										<i class="fab fa-r-project" aria-hidden="true"></i> 
-										<a href="https://www.bigbookofr.com/" target="_blank" rel="noopener noreferrer">
-											The Big Book of R
-										</a>
-									</h3>
-								</article>
-							</section>
-
-							<br>
-							<br>
-							<!-- Infographics and Cheat Sheets Section -->
-							<h2 class="major">Infographics and Cheat Sheets</h2>
-							<p>Links to original source included.</p>
-							
-							<section class="features">
-								<article class="expandable-image">
-									<h3 class="major">Data Import with the tidyverse</h3>
-									<div class="image content">
-										<a href="images/data-import-1.png" target="_blank" rel="noopener noreferrer">
-											<img loading="lazy" src="images/data-import-1-thumb.webp" alt="Data Import Cheat Sheet Page 1" class="expand-image">
-										</a>
-										<a href="images/data-import-2.png" target="_blank" rel="noopener noreferrer">
-											<img loading="lazy" src="images/data-import-2-thumb.webp" alt="Data Import Cheat Sheet Page 2" class="expand-image">
-										</a>
-									</div>
-									<a href="https://readr.tidyverse.org/index.html" target="_blank" rel="noopener noreferrer" class="special">Learn more</a>
-								</article>
-
-								<article class="expandable-image">
-									<h3 class="major">Data Tidying with tidyr</h3>
-									<div class="image content">
-										<a href="images/tidyr-cheatsheet_1.png" target="_blank" rel="noopener noreferrer">
-											<img loading="lazy" src="images/tidyr-cheatsheet_1-thumb.webp" alt="Tidyr Cheat Sheet Page 1" class="expand-image">
-										</a>
-										<a href="images/tidyr-cheatsheet_2.png" target="_blank" rel="noopener noreferrer">
-											<img loading="lazy" src="images/tidyr-cheatsheet_2-thumb.webp" alt="Tidyr Cheat Sheet Page 2" class="expand-image">
-										</a>
-									</div>
-									<a href="https://tidyr.tidyverse.org/" target="_blank" rel="noopener noreferrer" class="special">Learn more</a>
-								</article>
-
-								<article class="expandable-image">
-									<h3 class="major">Data Transformation with dplyr</h3>
-									<div class="image content">
-										<a href="images/dplyr-cheatsheet_1.png" target="_blank" rel="noopener noreferrer">
-											<img loading="lazy" src="images/dplyr-cheatsheet_1-thumb.webp" alt="Dplyr Cheat Sheet Page 1" class="expand-image">
-										</a>
-										<a href="images/dplyr-cheatsheet_2.png" target="_blank" rel="noopener noreferrer">
-											<img loading="lazy" src="images/dplyr-cheatsheet_2-thumb.webp" alt="Dplyr Cheat Sheet Page 2" class="expand-image">
-										</a>
-									</div>
-									<a href="https://dplyr.tidyverse.org/" target="_blank" rel="noopener noreferrer" class="special">Learn more</a>
-								</article>
-
-								<article class="expandable-image">
-									<h3 class="major">Data Visualization with ggplot2</h3>
-									<div class="image content">
-										<a href="images/ggplot2-cheatsheet1024_1.png" target="_blank" rel="noopener noreferrer">
-											<img loading="lazy" src="images/ggplot2-cheatsheet1024_1-thumb.webp" alt="Ggplot2 Cheat Sheet Page 1" class="expand-image">
-										</a>
-										<a href="images/ggplot2-cheatsheet1024_2.png" target="_blank" rel="noopener noreferrer">
-											<img loading="lazy" src="images/ggplot2-cheatsheet1024_2-thumb.webp" alt="Ggplot2 Cheat Sheet Page 2" class="expand-image">
-										</a>
-									</div>
-									<a href="https://ggplot2.tidyverse.org/" target="_blank" rel="noopener noreferrer" class="special">Learn more</a>
-								</article>	
-								
-								<article class="expandable-image">
-									<h3 class="major">Spatial manipulation with sf</h3>
-									<div class="image content">
-										<a href="images/sf-cheatsheet_1.png" target="_blank" rel="noopener noreferrer">
-											<img loading="lazy" src="images/sf-cheatsheet_1-thumb.webp" alt="SF Cheat Sheet Page 1" class="expand-image">
-										</a>
-										<a href="images/sf-cheatsheet_2.png" target="_blank" rel="noopener noreferrer">
-											<img loading="lazy" src="images/sf-cheatsheet_2-thumb.webp" alt="SF Cheat Sheet Page 2" class="expand-image">
-										</a>
-									</div>
-									<a href="https://r-spatial.github.io/sf/" target="_blank" rel="noopener noreferrer" class="special">Learn more</a>
-								</article>	
-
-								<article class="expandable-image">
-									<h3 class="major">Write and Render with Markdown</h3>
-									<div class="image content">
-										<a href="images/rmarkdown-2.0-1.png" target="_blank" rel="noopener noreferrer">
-											<img loading="lazy" src="images/rmarkdown-2.0-1-thumb.webp" alt="R Markdown Cheat Sheet Page 1" class="expand-image">
-										</a>
-										<a href="images/rmarkdown-2.0-2.png" target="_blank" rel="noopener noreferrer">
-											<img loading="lazy" src="images/rmarkdown-2.0-2-thumb.webp" alt="R Markdown Cheat Sheet Page 2" class="expand-image">
-										</a>
-									</div>
-									<a href="https://rmarkdown.rstudio.com/" target="_blank" rel="noopener noreferrer" class="special">Learn more</a>
-								</article>	
-							</section>
-							</div><!-- end .academic-only -->
 						</div>
 					</div>
 				</div>
 			</section>
 
-			<!-- Footer -->
-			<footer id="footer">
+			<section class="wrapper">
 				<div class="inner">
-					<h2 class="major">Contact Details and Socials</h2>
-					<ul class="contact">
-						<li class="icon solid fa-envelope">
-							<a href="mailto:thomas.williams@abo.fi" target="_blank" rel="noopener noreferrer">thomas.williams@abo.fi</a>
-						</li>
-						<li class="icon solid fa-graduation-cap">
-							<a href="https://scholar.google.com/citations?user=3uMUK9wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-						</li>
-						<li class="icon brands fa-orcid">
-							<a href="https://orcid.org/0000-0002-6616-955X" target="_blank" rel="noopener noreferrer">Thomas Williams</a>
-						</li>
-						<li class="icon brands fa-researchgate">
-							<a href="https://www.researchgate.net/profile/Thomas-Williams-3" target="_blank" rel="noopener noreferrer">Thomas Williams</a>
-						</li>
-						<li class="icon brands fa-bluesky">
-							<a href="https://bsky.app/profile/tjw97.bsky.social" target="_blank" rel="noopener noreferrer">@tjw97.bsky.social</a>
-						</li>
-						<li class="icon brands fa-linkedin">
-							<a href="https://www.linkedin.com/in/tjwinspire/" target="_blank" rel="noopener noreferrer">tjw-inspire</a>
-						</li>
-						<li class="icon brands fa-github">
-							<a href="https://github.com/tjw-benth" target="_blank" rel="noopener noreferrer">tjw-benth</a>
-						</li>
-						<li class="icon brands fa-x-twitter">
-							<a href="https://twitter.com/tjw_97" target="_blank" rel="noopener noreferrer">@tjw_97</a>
-						</li>
-						<li class="icon solid fa-id-card">
-							<a href="https://sciprofiles.com/profile/tjw-benth" target="_blank" rel="noopener noreferrer">SciProfiles</a>
-						</li>
-						<li class="icon solid fa-home">
-							<address>
-								<a href="https://www.abo.fi/en/faculty-of-science-and-engineering/" target="_blank" rel="noopener noreferrer">
-									Aurum / Faculty of Science and Engineering<br />
-									Åbo Akademi University<br />
-									Henrikinkatu 2<br />
-									20500 Turku<br />
-									Finland
-								</a>
-							</address>
-						</li>
-					</ul>
-					<ul class="copyright">
-						<li>&copy; TJW 2026. All rights reserved.</li>
-						<li>Design: <a href="https://html5up.net" target="_blank" rel="noopener noreferrer">HTML5 UP</a></li>
-					</ul>
+					<h2 class="major">TidyTuesday Projects</h2>
+					<p>A showcase of my data analysis and visualization projects from <a href="https://github.com/rfordatascience/tidytuesday?tab=readme-ov-file" target="_blank" rel="noopener noreferrer">TidyTuesday</a>, a community data science initiative. You can explore all of my projects in <a href="https://github.com/tjw-benth/TidyTuesday" target="_blank" rel="noopener noreferrer">my GitHub repository</a>.</p>
+					<p class="when"><strong>Featured Highlights:</strong> Two random projects are showcased below. Refresh the page to see different projects!</p>
+					<div id="tidytuesday-highlights" class="two-up"></div>
 				</div>
-			</footer>
+			</section>
+
+			<section class="wrapper style2 packages">
+				<div class="inner">
+					<h2 class="major">R packages</h2>
+					<p>A small sample of ones I use regularly.</p>
+				</div>
+				<div class="inner row-split">
+					<h2>Data wrangling</h2>
+					<div>
+						<div class="pkg-one">
+							<div>
+								<ul>
+									<li><a href="https://cli.r-lib.org/reference/index.html" target="_blank" rel="noopener noreferrer">cli</a> - Command line interface tools</li>
+									<li><a href="https://www.tidyverse.org/index.html" target="_blank" rel="noopener noreferrer">tidyverse</a> - Collection of data science packages</li>
+									<li><a href="https://docs.ropensci.org/worrms/" target="_blank" rel="noopener noreferrer">worrms</a> - World Register of Marine Species client</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="inner row-split">
+					<h2>Data analysis</h2>
+					<div>
+						<div class="pkg-grid">
+							<div>
+								<h3>Mixed models &amp; GLS</h3>
+								<ul>
+									<li><a href="https://cran.r-project.org/web/packages/nlme/index.html" target="_blank" rel="noopener noreferrer">nlme</a> — GLS and linear mixed models; heteroscedastic variance structures</li>
+									<li><a href="https://glmmtmb.github.io/glmmTMB/" target="_blank" rel="noopener noreferrer">glmmTMB</a> — generalised mixed models with flexible variance and zero-inflation</li>
+									<li><a href="https://cran.r-project.org/web/packages/lme4/index.html" target="_blank" rel="noopener noreferrer">lme4</a> — standard mixed-effects models</li>
+								</ul>
+							</div>
+							<div>
+								<h3>Multivariate ecology</h3>
+								<ul>
+									<li><a href="https://github.com/vegandevs/vegan" target="_blank" rel="noopener noreferrer">vegan</a> — community ecology; PERMANOVA, ordination, diversity indices</li>
+									<li><a href="https://jenniniku.github.io/gllvm/" target="_blank" rel="noopener noreferrer">gllvm</a> — generalised linear latent variable models for multivariate abundance data</li>
+									<li><a href="https://cran.r-project.org/web/packages/betapart/index.html" target="_blank" rel="noopener noreferrer">betapart</a> — beta diversity partitioning</li>
+								</ul>
+							</div>
+							<div>
+								<h3>Functional diversity</h3>
+								<ul>
+									<li><a href="https://cran.r-project.org/web/packages/FD/index.html" target="_blank" rel="noopener noreferrer">FD</a> — functional diversity indices and community-weighted means</li>
+								</ul>
+							</div>
+							<div>
+								<h3>Post-hoc inference &amp; model selection</h3>
+								<ul>
+									<li><a href="https://cran.r-project.org/web/packages/emmeans/index.html" target="_blank" rel="noopener noreferrer">emmeans</a> — estimated marginal means and contrasts</li>
+									<li><a href="https://cran.r-project.org/web/packages/MuMIn/index.html" target="_blank" rel="noopener noreferrer">MuMIn</a> — multi-model inference and AICc selection</li>
+								</ul>
+							</div>
+							<div>
+								<h3>Model validation</h3>
+								<ul>
+									<li><a href="https://cran.r-project.org/web/packages/DHARMa/index.html" target="_blank" rel="noopener noreferrer">DHARMa</a> — residual diagnostics for hierarchical models using simulation</li>
+								</ul>
+							</div>
+							<div>
+								<h3>Bayesian</h3>
+								<ul>
+									<li><a href="https://paul-buerkner.github.io/brms/" target="_blank" rel="noopener noreferrer">brms</a> — Bayesian mixed models via Stan</li>
+								</ul>
+							</div>
+							<div>
+								<h3>Reproducible pipelines</h3>
+								<ul>
+									<li><a href="https://docs.ropensci.org/targets/" target="_blank" rel="noopener noreferrer">targets</a> — pipeline toolkit for reproducible R workflows</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="inner row-split">
+					<h2>Plotting</h2>
+					<div>
+						<div class="pkg-one">
+							<div>
+								<ul>
+									<li><a href="https://gganimate.com/articles/gganimate.html" target="_blank" rel="noopener noreferrer">gganimate</a> - Animated ggplot2 graphics</li>
+									<li><a href="https://davidhodge931.github.io/ggblanket/index.html" target="_blank" rel="noopener noreferrer">ggblanket</a> - Simplified ggplot2 wrapper</li>
+									<li><a href="https://mikkovihtakari.github.io/ggOceanMaps/" target="_blank" rel="noopener noreferrer">ggOceanMaps</a> - Ocean and land maps</li>
+									<li><a href="https://github.com/davidsjoberg/ggstream" target="_blank" rel="noopener noreferrer">ggstream</a> - Stream plots in ggplot2</li>
+									<li><a href="https://wilkelab.org/ggtext/" target="_blank" rel="noopener noreferrer">ggtext</a> - Rich text rendering for ggplot2</li>
+									<li><a href="https://github.com/BlakeRMills/MetBrewer" target="_blank" rel="noopener noreferrer">MetBrewer</a> - Color palettes from the Met Museum</li>
+									<li><a href="https://patchwork.data-imaginist.com/" target="_blank" rel="noopener noreferrer">patchwork</a> - Compose ggplot2 plots</li>
+									<li><a href="https://r-spatial.github.io/sf/" target="_blank" rel="noopener noreferrer">sf</a> - Simple features for spatial data</li>
+									<li><a href="https://edzer.github.io/sp/" target="_blank" rel="noopener noreferrer">sp</a> - Spatial data classes and methods</li>
+									<li><a href="https://plotly.com/r/violin/" target="_blank" rel="noopener noreferrer">plotly</a> - Interactive web graphics</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="wrapper reading">
+				<div class="inner row-split">
+					<h2>Books and Literature</h2>
+					<div>
+						<p>A selection that I always seem to refer back to.</p>
+						<ul class="pub-list">
+							<li>
+								<p><a href="https://www.google.com/search?q=Data%20Structures%20%26%20Algorithms%20With%20Python%20-%20Kent%20D.%20Lee%2C%20Steve%20Hubbard" target="_blank" rel="noopener noreferrer">Data Structures & Algorithms With Python</a><br><em>Kent D. Lee & Steve Hubbard</em></p>
+							</li>
+							<li>
+								<p><a href="https://www.google.com/search?q=Data%20Visualization%20with%20R%20-%20Rob%20Kabacoff" target="_blank" rel="noopener noreferrer">Data Visualization with R</a><br><em>Rob Kabacoff</em></p>
+							</li>
+							<li>
+								<p><a href="https://www.google.com/search?q=Practical%20Statistics%20for%20Data%20Scientists" target="_blank" rel="noopener noreferrer">Practical Statistics for Data Scientists, 2nd edition</a><br><em>Peter Bruce, Andrew Bruce & Peter Gedeck</em></p>
+							</li>
+							<li>
+								<p><a href="https://raps-with-r.dev/" target="_blank" rel="noopener noreferrer">Building reproducible analytical pipelines with R</a><br><em>Bruno Rodrigues</em></p>
+							</li>
+							<li>
+								<p><a href="https://www.springer.com/gp/book/9780387874579" target="_blank" rel="noopener noreferrer">Mixed Effects Models and Extensions in Ecology with R</a><br><em>Alain Zuur, Elena Ieno, Neil Walker, Anatoly Saveliev &amp; Graham Smith</em></p>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="inner row-split">
+					<h2>Other Resources</h2>
+					<div>
+						<p>A selection of resources that I have found useful.</p>
+						<ul class="pub-list">
+							<li>
+								<p><a href="https://github.com/Chandra0505/Data-Science-Resources" target="_blank" rel="noopener noreferrer">Data Science Resources (Github)</a></p>
+							</li>
+							<li>
+								<p><a href="https://www.bigbookofr.com/" target="_blank" rel="noopener noreferrer">The Big Book of R</a></p>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<section class="wrapper style2">
+				<div class="inner">
+					<h2 class="major">Infographics and Cheat Sheets</h2>
+					<p>Links to original source included.</p>
+					<div class="cards">
+						<article class="sheet">
+							<h3>Data Import with the tidyverse</h3>
+							<div class="pair">
+								<a href="images/data-import-1.png" target="_blank" rel="noopener noreferrer"><img src="images/data-import-1-thumb.webp" alt="Data Import Cheat Sheet Page 1" loading="lazy"></a>
+								<a href="images/data-import-2.png" target="_blank" rel="noopener noreferrer"><img src="images/data-import-2-thumb.webp" alt="Data Import Cheat Sheet Page 2" loading="lazy"></a>
+							</div>
+							<a href="https://readr.tidyverse.org/index.html" target="_blank" rel="noopener noreferrer">Learn more</a>
+						</article>
+						<article class="sheet">
+							<h3>Data Tidying with tidyr</h3>
+							<div class="pair">
+								<a href="images/tidyr-cheatsheet_1.png" target="_blank" rel="noopener noreferrer"><img src="images/tidyr-cheatsheet_1-thumb.webp" alt="Tidyr Cheat Sheet Page 1" loading="lazy"></a>
+								<a href="images/tidyr-cheatsheet_2.png" target="_blank" rel="noopener noreferrer"><img src="images/tidyr-cheatsheet_2-thumb.webp" alt="Tidyr Cheat Sheet Page 2" loading="lazy"></a>
+							</div>
+							<a href="https://tidyr.tidyverse.org/" target="_blank" rel="noopener noreferrer">Learn more</a>
+						</article>
+						<article class="sheet">
+							<h3>Data Transformation with dplyr</h3>
+							<div class="pair">
+								<a href="images/dplyr-cheatsheet_1.png" target="_blank" rel="noopener noreferrer"><img src="images/dplyr-cheatsheet_1-thumb.webp" alt="Dplyr Cheat Sheet Page 1" loading="lazy"></a>
+								<a href="images/dplyr-cheatsheet_2.png" target="_blank" rel="noopener noreferrer"><img src="images/dplyr-cheatsheet_2-thumb.webp" alt="Dplyr Cheat Sheet Page 2" loading="lazy"></a>
+							</div>
+							<a href="https://dplyr.tidyverse.org/" target="_blank" rel="noopener noreferrer">Learn more</a>
+						</article>
+						<article class="sheet">
+							<h3>Data Visualization with ggplot2</h3>
+							<div class="pair">
+								<a href="images/ggplot2-cheatsheet1024_1.png" target="_blank" rel="noopener noreferrer"><img src="images/ggplot2-cheatsheet1024_1-thumb.webp" alt="Ggplot2 Cheat Sheet Page 1" loading="lazy"></a>
+								<a href="images/ggplot2-cheatsheet1024_2.png" target="_blank" rel="noopener noreferrer"><img src="images/ggplot2-cheatsheet1024_2-thumb.webp" alt="Ggplot2 Cheat Sheet Page 2" loading="lazy"></a>
+							</div>
+							<a href="https://ggplot2.tidyverse.org/" target="_blank" rel="noopener noreferrer">Learn more</a>
+						</article>
+						<article class="sheet">
+							<h3>Spatial manipulation with sf</h3>
+							<div class="pair">
+								<a href="images/sf-cheatsheet_1.png" target="_blank" rel="noopener noreferrer"><img src="images/sf-cheatsheet_1-thumb.webp" alt="SF Cheat Sheet Page 1" loading="lazy"></a>
+								<a href="images/sf-cheatsheet_2.png" target="_blank" rel="noopener noreferrer"><img src="images/sf-cheatsheet_2-thumb.webp" alt="SF Cheat Sheet Page 2" loading="lazy"></a>
+							</div>
+							<a href="https://r-spatial.github.io/sf/" target="_blank" rel="noopener noreferrer">Learn more</a>
+						</article>
+						<article class="sheet">
+							<h3>Write and Render with Markdown</h3>
+							<div class="pair">
+								<a href="images/rmarkdown-2.0-1.png" target="_blank" rel="noopener noreferrer"><img src="images/rmarkdown-2.0-1-thumb.webp" alt="R Markdown Cheat Sheet Page 1" loading="lazy"></a>
+								<a href="images/rmarkdown-2.0-2.png" target="_blank" rel="noopener noreferrer"><img src="images/rmarkdown-2.0-2-thumb.webp" alt="R Markdown Cheat Sheet Page 2" loading="lazy"></a>
+							</div>
+							<a href="https://rmarkdown.rstudio.com/" target="_blank" rel="noopener noreferrer">Learn more</a>
+						</article>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- Footer -->
+		<footer id="footer">
+			<div class="inner">
+				<h2 class="major">Contact Details and Socials</h2>
+				<ul class="link-row contact-icons">
+					<li><a href="mailto:thomas.williams@abo.fi" class="icon solid fa-envelope" aria-label="thomas.williams@abo.fi" title="thomas.williams@abo.fi"></a></li>
+					<li><a href="https://scholar.google.com/citations?user=3uMUK9wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="icon brands fa-google-scholar" aria-label="Google Scholar" title="Google Scholar"></a></li>
+					<li><a href="https://orcid.org/0000-0002-6616-955X" target="_blank" rel="noopener noreferrer" class="icon brands fa-orcid" aria-label="ORCID" title="ORCID"></a></li>
+					<li><a href="https://www.researchgate.net/profile/Thomas-Williams-3" target="_blank" rel="noopener noreferrer" class="icon brands fa-researchgate" aria-label="ResearchGate" title="ResearchGate"></a></li>
+					<li><a href="https://bsky.app/profile/tjw97.bsky.social" target="_blank" rel="noopener noreferrer" class="icon brands fa-bluesky" aria-label="Bluesky" title="Bluesky"></a></li>
+					<li><a href="https://www.linkedin.com/in/tjwinspire/" target="_blank" rel="noopener noreferrer" class="icon brands fa-linkedin" aria-label="LinkedIn" title="LinkedIn"></a></li>
+					<li><a href="https://github.com/tjw-benth" target="_blank" rel="noopener noreferrer" class="icon brands fa-github" aria-label="GitHub" title="GitHub"></a></li>
+					<li><a href="https://twitter.com/tjw_97" target="_blank" rel="noopener noreferrer" class="icon brands fa-x-twitter" aria-label="X" title="X"></a></li>
+					<li><a href="https://sciprofiles.com/profile/tjw-benth" target="_blank" rel="noopener noreferrer" class="icon solid fa-id-card" aria-label="SciProfiles" title="SciProfiles"></a></li>
+				</ul>
+				<address><a href="https://www.abo.fi/en/faculty-of-science-and-engineering/" target="_blank" rel="noopener noreferrer">Aurum / Faculty of Science and Engineering, Åbo Akademi University, Henrikinkatu 2, 20500 Turku, Finland</a></address>
+				<ul class="copyright">
+					<li>&copy; TJW 2026. All rights reserved.</li>
+					<li>Design: <a href="https://html5up.net" target="_blank" rel="noopener noreferrer">HTML5 UP</a></li>
+				</ul>
+			</div>
+		</footer>
 
 		</div>
 
@@ -400,19 +318,7 @@
 		<script src="assets/js/breakpoints.min.js"></script>
 		<script src="assets/js/util.js"></script>
 		<script src="assets/js/main.js"></script>
-		<script src="assets/js/toggle.js"></script>
 		<script>
-			document.addEventListener("DOMContentLoaded", function () {
-				const expandLinks = document.querySelectorAll(".special");
-				const expandImages = document.querySelectorAll(".expand-image");
-				
-				expandLinks.forEach((link, index) => {
-					link.addEventListener("click", function () {
-						expandImages[index].classList.toggle("expanded");
-					});
-				});
-			});
-					
 			// TidyTuesday: fetch live from Tidytuesday_index.json in the TidyTuesday repo
 			fetch('https://raw.githubusercontent.com/tjw-benth/TidyTuesday/main/Tidytuesday_index.json')
 				.then(function(r) { return r.json(); })

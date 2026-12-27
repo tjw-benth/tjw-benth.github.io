@@ -7,25 +7,50 @@
 	<meta name="description" content="What data this website collects, why, how long it is kept, and how to have it deleted.">
 	<meta name="author" content="Tom Williams">
 	<link rel="icon" href="favicon.png" type="image/png">
-	<link rel="stylesheet" href="assets/css/main.css?v=20261227">
+	<link rel="stylesheet" href="assets/css/main.css?v=20261227g">
 </head>
-
 <body>
 	<div id="page-wrapper">
+
+		<!-- Header -->
 		<header id="header">
-			<h1><a href="index.html">TJW</a></h1>
+			<div class="bar">
+				<h1><a href="index.html">TJW</a></h1>
+				<nav aria-label="Main">
+					<a href="index.html">Home</a>
+					<a href="publications.html">Publications</a>
+					<a href="projects.html">Projects</a>
+					<a href="datascience.html">Data Science</a>
+					<a href="#menu" aria-label="Open navigation menu">Menu</a>
+				</nav>
+			</div>
 		</header>
 
-		<section id="wrapper">
-			<header>
+		<!-- Navigation Menu -->
+		<nav id="menu" role="navigation" aria-label="Main navigation">
+			<div class="inner">
+				<h2>Menu</h2>
+				<ul class="links">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="publications.html">Publications</a></li>
+					<li><a href="projects.html">Projects</a></li>
+					<li><a href="datascience.html">Data Science</a></li>
+					<li><a href="#footer">Contact</a></li>
+				</ul>
+				<button type="button" class="close" aria-label="Close menu">Close</button>
+			</div>
+		</nav>
+
+		<!-- Main Content -->
+		<main id="wrapper">
+			<section class="wrapper page-head">
 				<div class="inner">
-					<span class="fas fa-dragon" style="font-size:24px;"></span>
-					<h2>Privacy</h2>
+					<h2 class="page-title">Privacy</h2>
 					<p>What this site collects, and what happens to it.</p>
 				</div>
-			</header>
+			</section>
 
-			<div class="wrapper">
+			<section class="wrapper style2 prose">
 				<div class="inner">
 					<h3 class="major">Who is responsible</h3>
 					<p>This site is run by Tom Williams. To ask about your data, email <a href="mailto:thomas.williams@abo.fi">thomas.williams@abo.fi</a>, or write to me at:</p>
@@ -56,15 +81,11 @@
 								<tr><td>GitHub Pages</td><td>Hosting the site</td><td>All pages</td></tr>
 								<tr><td>Cloudflare Turnstile</td><td>Bot check for the CV download</td><td>Home, Projects, Publications, Data Science</td></tr>
 								<tr><td>GoatCounter</td><td>Visit statistics</td><td>Home, Projects, Publications, Data Science</td></tr>
-								<tr><td>jsDelivr and Bluesky</td><td>Latest posts</td><td>Home</td></tr>
 								<tr><td>CARTO</td><td>Map background</td><td>Home</td></tr>
 								<tr><td>GitHub (raw files)</td><td>TidyTuesday highlights</td><td>Data Science</td></tr>
 							</tbody>
 						</table>
 					</div>
-
-					<h3 class="major">Stored in your browser</h3>
-					<p>The General / Academic switch remembers your choice in your browser’s local storage. It is not sent to me.</p>
 
 					<h3 class="major">Your rights</h3>
 					<p>You can ask to see, correct or delete the data I hold about you, and withdraw consent at any time. You can also complain to the <a href="https://tietosuoja.fi/en/home" target="_blank" rel="noopener noreferrer">Finnish Data Protection Ombudsman</a> or to the data protection authority where you live.</p>
@@ -75,8 +96,38 @@
 						<li><a href="index.html" class="button">Back to the homepage</a></li>
 					</ul>
 				</div>
+			</section>
+		</main>
+
+		<!-- Footer -->
+		<footer id="footer">
+			<div class="inner">
+				<h2 class="major">Contact Details and Socials</h2>
+				<ul class="link-row contact-icons">
+					<li><a href="mailto:thomas.williams@abo.fi" class="icon solid fa-envelope" aria-label="thomas.williams@abo.fi" title="thomas.williams@abo.fi"></a></li>
+					<li><a href="https://scholar.google.com/citations?user=3uMUK9wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="icon brands fa-google-scholar" aria-label="Google Scholar" title="Google Scholar"></a></li>
+					<li><a href="https://orcid.org/0000-0002-6616-955X" target="_blank" rel="noopener noreferrer" class="icon brands fa-orcid" aria-label="ORCID" title="ORCID"></a></li>
+					<li><a href="https://www.researchgate.net/profile/Thomas-Williams-3" target="_blank" rel="noopener noreferrer" class="icon brands fa-researchgate" aria-label="ResearchGate" title="ResearchGate"></a></li>
+					<li><a href="https://bsky.app/profile/tjw97.bsky.social" target="_blank" rel="noopener noreferrer" class="icon brands fa-bluesky" aria-label="Bluesky" title="Bluesky"></a></li>
+					<li><a href="https://www.linkedin.com/in/tjwinspire/" target="_blank" rel="noopener noreferrer" class="icon brands fa-linkedin" aria-label="LinkedIn" title="LinkedIn"></a></li>
+					<li><a href="https://github.com/tjw-benth" target="_blank" rel="noopener noreferrer" class="icon brands fa-github" aria-label="GitHub" title="GitHub"></a></li>
+					<li><a href="https://twitter.com/tjw_97" target="_blank" rel="noopener noreferrer" class="icon brands fa-x-twitter" aria-label="X" title="X"></a></li>
+					<li><a href="https://sciprofiles.com/profile/tjw-benth" target="_blank" rel="noopener noreferrer" class="icon solid fa-id-card" aria-label="SciProfiles" title="SciProfiles"></a></li>
+				</ul>
+				<address><a href="https://www.abo.fi/en/faculty-of-science-and-engineering/" target="_blank" rel="noopener noreferrer">Aurum / Faculty of Science and Engineering, Åbo Akademi University, Henrikinkatu 2, 20500 Turku, Finland</a></address>
+				<ul class="copyright">
+					<li>&copy; TJW 2026. All rights reserved.</li>
+					<li>Design: <a href="https://html5up.net" target="_blank" rel="noopener noreferrer">HTML5 UP</a></li>
+				</ul>
 			</div>
-		</section>
+		</footer>
 	</div>
+
+	<!-- Scripts -->
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/browser.min.js"></script>
+	<script src="assets/js/breakpoints.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<script src="assets/js/main.js"></script>
 </body>
 </html>

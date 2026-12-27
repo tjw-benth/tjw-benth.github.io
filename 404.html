@@ -7,25 +7,50 @@
 	<title>Page not found — Tom Williams</title>
 	<!-- paths start with / because Pages serves this file for missing addresses at any depth -->
 	<link rel="icon" href="/favicon.png" type="image/png">
-	<link rel="stylesheet" href="/assets/css/main.css?v=20261227">
+	<link rel="stylesheet" href="/assets/css/main.css?v=20261227g">
 </head>
-
 <body>
 	<div id="page-wrapper">
+
+		<!-- Header -->
 		<header id="header">
-			<h1><a href="/">TJW</a></h1>
+			<div class="bar">
+				<h1><a href="/">TJW</a></h1>
+				<nav aria-label="Main">
+					<a href="/">Home</a>
+					<a href="/publications.html">Publications</a>
+					<a href="/projects.html">Projects</a>
+					<a href="/datascience.html">Data Science</a>
+					<a href="#menu" aria-label="Open navigation menu">Menu</a>
+				</nav>
+			</div>
 		</header>
 
-		<section id="wrapper">
-			<header>
+		<!-- Navigation Menu -->
+		<nav id="menu" role="navigation" aria-label="Main navigation">
+			<div class="inner">
+				<h2>Menu</h2>
+				<ul class="links">
+					<li><a href="/">Home</a></li>
+					<li><a href="/publications.html">Publications</a></li>
+					<li><a href="/projects.html">Projects</a></li>
+					<li><a href="/datascience.html">Data Science</a></li>
+					<li><a href="#footer">Contact</a></li>
+				</ul>
+				<button type="button" class="close" aria-label="Close menu">Close</button>
+			</div>
+		</nav>
+
+		<!-- Main Content -->
+		<main id="wrapper">
+			<section class="wrapper page-head">
 				<div class="inner">
-					<span class="fas fa-dragon" style="font-size:24px;"></span>
-					<h2>Page not found</h2>
+					<h2 class="page-title">Page not found</h2>
 					<p>There is nothing at this address. It may have moved, or the link may be mistyped.</p>
 				</div>
-			</header>
+			</section>
 
-			<div class="wrapper">
+			<section class="wrapper style2 prose">
 				<div class="inner">
 					<ul class="actions">
 						<li><a href="/" class="button primary">Home</a></li>
@@ -34,8 +59,38 @@
 						<li><a href="/datascience.html" class="button">Data Science</a></li>
 					</ul>
 				</div>
+			</section>
+		</main>
+
+		<!-- Footer -->
+		<footer id="footer">
+			<div class="inner">
+				<h2 class="major">Contact Details and Socials</h2>
+				<ul class="link-row contact-icons">
+					<li><a href="mailto:thomas.williams@abo.fi" class="icon solid fa-envelope" aria-label="thomas.williams@abo.fi" title="thomas.williams@abo.fi"></a></li>
+					<li><a href="https://scholar.google.com/citations?user=3uMUK9wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="icon brands fa-google-scholar" aria-label="Google Scholar" title="Google Scholar"></a></li>
+					<li><a href="https://orcid.org/0000-0002-6616-955X" target="_blank" rel="noopener noreferrer" class="icon brands fa-orcid" aria-label="ORCID" title="ORCID"></a></li>
+					<li><a href="https://www.researchgate.net/profile/Thomas-Williams-3" target="_blank" rel="noopener noreferrer" class="icon brands fa-researchgate" aria-label="ResearchGate" title="ResearchGate"></a></li>
+					<li><a href="https://bsky.app/profile/tjw97.bsky.social" target="_blank" rel="noopener noreferrer" class="icon brands fa-bluesky" aria-label="Bluesky" title="Bluesky"></a></li>
+					<li><a href="https://www.linkedin.com/in/tjwinspire/" target="_blank" rel="noopener noreferrer" class="icon brands fa-linkedin" aria-label="LinkedIn" title="LinkedIn"></a></li>
+					<li><a href="https://github.com/tjw-benth" target="_blank" rel="noopener noreferrer" class="icon brands fa-github" aria-label="GitHub" title="GitHub"></a></li>
+					<li><a href="https://twitter.com/tjw_97" target="_blank" rel="noopener noreferrer" class="icon brands fa-x-twitter" aria-label="X" title="X"></a></li>
+					<li><a href="https://sciprofiles.com/profile/tjw-benth" target="_blank" rel="noopener noreferrer" class="icon solid fa-id-card" aria-label="SciProfiles" title="SciProfiles"></a></li>
+				</ul>
+				<address><a href="https://www.abo.fi/en/faculty-of-science-and-engineering/" target="_blank" rel="noopener noreferrer">Aurum / Faculty of Science and Engineering, Åbo Akademi University, Henrikinkatu 2, 20500 Turku, Finland</a></address>
+				<ul class="copyright">
+					<li>&copy; TJW 2026. All rights reserved.</li>
+					<li>Design: <a href="https://html5up.net" target="_blank" rel="noopener noreferrer">HTML5 UP</a></li>
+				</ul>
 			</div>
-		</section>
+		</footer>
 	</div>
+
+	<!-- Scripts -->
+	<script src="/assets/js/jquery.min.js"></script>
+	<script src="/assets/js/browser.min.js"></script>
+	<script src="/assets/js/breakpoints.min.js"></script>
+	<script src="/assets/js/util.js"></script>
+	<script src="/assets/js/main.js"></script>
 </body>
 </html>
