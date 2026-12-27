@@ -3293,6 +3293,9 @@ input, select, textarea {
 				white-space: nowrap;
 				text-indent: 4em;
 				position: relative;
+				/* hides the indented "Menu" text, which otherwise lands on the audience toggle */
+				overflow: hidden;
+				vertical-align: top;
 			}
 
 				#header nav a[href="#menu"]:before {
@@ -4269,6 +4272,17 @@ body:not([data-mode]) .general-only { display: none !important; }
 #audience-toggle:hover {
 	border-color: rgba(255,255,255,0.7);
 	color: #fff;
+}
+
+/* A long link in a Bluesky post can't wrap by default and makes phones scroll sideways.
+   overflow-wrap is inherited, so this reaches inside the embed's shadow DOM. */
+bsky-embed {
+	overflow-wrap: anywhere;
+}
+
+/* bare DOI links on the Publications page are wider than the narrowest phones */
+#wrapper a {
+	overflow-wrap: break-word;
 }
 
 /* Impact numbers strip */
