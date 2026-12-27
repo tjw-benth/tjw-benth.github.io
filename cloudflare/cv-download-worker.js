@@ -11,6 +11,9 @@
 // Turnstile check) is the only way to fetch it. Updating the CV = replacing the file in that repo.
 const CV_SOURCE = 'https://api.github.com/repos/tjw-benth/cv-private/contents/williams_CV.pdf';
 
+// privacy.html promises that CV download emails are deleted after 12 months; change both together
+const EMAIL_TTL_SECONDS = 365 * 24 * 60 * 60;
+
 export default {
   async fetch(request, env) {
     const cors = {
@@ -77,7 +80,7 @@ export default {
         email,
         timestamp: ts,
         country: request.headers.get('CF-IPCountry') || 'unknown',
-      }));
+      }), { expirationTtl: EMAIL_TTL_SECONDS });
     }
 
     return new Response(cv.body, {
